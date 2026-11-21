@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+
+# Manim render output
+media/
