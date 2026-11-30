@@ -5,11 +5,14 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "flask>=3.1.3",
     "manim>=0.22.1",
+    "scipy>=1.18.1",
 ]
 
 [project.scripts]
 pythonproject = "pythonproject:main"
+pythonproject-web = "pythonproject.web:main"
 
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]
